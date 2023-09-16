@@ -1,0 +1,14 @@
+On this page, you can manage the tenants that you use with IntuneCD. 
+
+You can select one tenant to be the "baseline" tenant, which serves as the standard for other tenants to follow. This baseline tenant is considered the golden standard, and other tenants should use it as a reference point for their configurations.
+
+<img width="1572" alt="tenanat1" src="https://github.com/almenscorner/intunecd-monitor/assets/78877636/73e2aa70-1f71-411a-9337-cf1fa03a6feb">
+
+To add a new tenant, just click **NEW TENANT**. The following information is needed to add a new tenant,
+- Display Name
+- Tenant Domain (example.onmicrosoft.com)
+- Git Repo URL (github.com/exampleuser/intunecd
+   - If you **do not** want to use the baseline Git repo as the source, you can configure a separate repo here. If no repo is configured, the tenant will use the baseline repo.
+- PAT token (if repo is configured)
+- Update args
+- Backup args (applicable only to tenants with a Git repo configured)
