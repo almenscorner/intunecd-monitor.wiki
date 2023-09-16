@@ -12,3 +12,5 @@ To add a new tenant, just click **NEW TENANT**. The following information is nee
 - PAT token (if repo is configured)
 - Update args
 - Backup args (applicable only to tenants with a Git repo configured)
+
+<img width="1572" alt="tenant2" src="https://github.com/almenscorner/intunecd-monitor/assets/78877636/13053c8a-4e13-4a66-aa8d-03b91956f7de">
