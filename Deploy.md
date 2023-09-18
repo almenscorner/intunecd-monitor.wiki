@@ -15,7 +15,7 @@ You only need to provide a few parameters to complete the deployment. Before con
 
 * Click on App Roles and create a new role, the Value must be set to "intunecd_admin"
 
-![Screenshot 2022-09-26 at 14 36 38](https://user-images.githubusercontent.com/78877636/192277729-15b4287b-f8bd-47cb-ab10-86f06598f9d2.png)
+<img width="586" alt="Screenshot 2023-09-18 at 15 31 22" src="https://github.com/almenscorner/intunecd-monitor/assets/78877636/4ef1f1a3-16b3-4aca-a55b-dc8d93d13227">
 
 * Continue to create a secret for the application and save the secret value, then go to the **Enterprise** app and note down the Client ID and Object ID.
 
