@@ -35,6 +35,6 @@ Once succussfully deployed, go back to the App Registration and add a new **Web*
 
 Navigate to [Azure AD Enterprise Applications](https://portal.azure.com/#view/Microsoft_AAD_IAM/StartboardApplicationsMenuBlade/~/AppAppsPreview/menuId~/null) and click on the IntuneCD Monitor app, add or edit an account you wish to be an admin in IntuneCD Monitor and assign the role created in prevoius steps.
 
-That's it. After a successful deployment you will be able to navigate to **https://{your_app_service_name}.azurewebsites.net** and see this window,
+That's it. After a successful deployment you will be able to navigate to **https://{your_app_service_name}.azurewebsites.net** and see the below window. If you see a `502 Bad Gateway`, be patient, the deployment is most likely not finished.
 
 <img width="1450" alt="Screenshot 2023-09-16 at 23 03 38" src="https://github.com/almenscorner/intunecd-monitor/assets/78877636/6b084275-0b6a-4ac6-b209-3fa7bcafba33">
