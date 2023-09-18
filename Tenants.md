@@ -16,6 +16,8 @@ To add a new tenant, just click **NEW TENANT**. The following information is nee
 - Create new branch
   - If checked will push changes to a new branch instead of `main` with the name `intunecd-backup-{date}`
 
+If no git repo is added to the tenant, the baseline repo will be used for updating.
+
 <img width="1572" alt="tenant2" src="https://github.com/almenscorner/intunecd-monitor/assets/78877636/13053c8a-4e13-4a66-aa8d-03b91956f7de">
 
 ## Edit
