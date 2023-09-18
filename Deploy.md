@@ -25,6 +25,8 @@ Click the button below and fill out the fields that are not pre-populated, the n
 
 [![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Falmenscorner%2Fintunecd-monitor%2Fdev%2Fdeploy_template.json)
 
+**NOTE:** admin or administrator are not valid usernames for the SQL db user.
+
 <img width="622" alt="Screenshot 2023-09-16 at 22 08 00" src="https://github.com/almenscorner/intunecd-monitor/assets/78877636/cd1e8b8b-216d-46b2-b5be-11ba2c441c20">
 
 Once succussfully deployed, go back to the App Registration and add a new **Web** redirection URI, add the following URIs: 
