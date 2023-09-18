@@ -4,6 +4,7 @@ You can select one tenant to be the "baseline" tenant, which serves as the stand
 
 <img width="1572" alt="tenanat1" src="https://github.com/almenscorner/intunecd-monitor/assets/78877636/73e2aa70-1f71-411a-9337-cf1fa03a6feb">
 
+## Add new
 To add a new tenant, just click **NEW TENANT**. The following information is needed to add a new tenant,
 - Display Name
 - Tenant Domain (example.onmicrosoft.com)
@@ -16,3 +17,6 @@ To add a new tenant, just click **NEW TENANT**. The following information is nee
   - If checked will push changes to a new branch instead of `main` with the name `intunecd-backup-{date}`
 
 <img width="1572" alt="tenant2" src="https://github.com/almenscorner/intunecd-monitor/assets/78877636/13053c8a-4e13-4a66-aa8d-03b91956f7de">
+
+## Edit
+Click the edit button and change the values you wish to change. Note that `Tenant PAT` should be left blank if you do not what to update the token.
