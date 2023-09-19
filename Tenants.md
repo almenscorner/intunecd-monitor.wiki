@@ -10,7 +10,7 @@ To add a new tenant, just click **NEW TENANT**. The following information is nee
 - Tenant Domain (example.onmicrosoft.com)
 - Git Repo URL (github.com/exampleuser/intunecd
    - If you **do not** want to use the baseline Git repo as the source, you can configure a separate repo here. If no repo is configured, the tenant will use the baseline repo.
-- PAT token (if repo is configured)
+- PAT token (Personal Access token, if repo is configured)
 - Update args
 - Backup args (applicable only to tenants with a Git repo configured)
 - Create new branch
