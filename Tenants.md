@@ -20,5 +20,9 @@ If no git repo is added to the tenant, the baseline repo will be used for updati
 
 <img width="1572" alt="tenant2" src="https://github.com/almenscorner/intunecd-monitor/assets/78877636/13053c8a-4e13-4a66-aa8d-03b91956f7de">
 
+Once clicking **Save**, you'll be redirected to authenticate with an account in the tenant you're adding and to accept the requested permissions.
+
+<img width="1572" alt="Screenshot 2023-09-19 at 20 46 10" src="https://github.com/almenscorner/intunecd-monitor/assets/78877636/90f2998f-f3a3-47ca-b580-5d25f7dadac1">
+
 ## Edit
 Click the edit button and change the values you wish to change. Note that `Tenant PAT` should be left blank if you do not what to update the token.
