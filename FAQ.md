@@ -1,6 +1,6 @@
 # Frequently Asked Question
 
-**How to change the timezone?**
+### **How to change the timezone?**
 
 _Go to your app services > Configuration > Timezone._
 _Edit the timezone to something you like: Europe/Amsterdam_
