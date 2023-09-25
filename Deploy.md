@@ -27,6 +27,8 @@ Click the button below and fill out the fields that are not pre-populated, the n
 
 **NOTE:** admin or administrator are not valid usernames for the SQL db user.
 
+**NOTE:** Selecting the B1 IntuneCD Farm Sku might cause issues like not being able to run more than one backup/update at a time.
+
 <img width="622" alt="Screenshot 2023-09-16 at 22 08 00" src="https://github.com/almenscorner/intunecd-monitor/assets/78877636/cd1e8b8b-216d-46b2-b5be-11ba2c441c20">
 
 Once succussfully deployed, go back to the App Registration and add a new **Web** redirection URI, add the following URIs: 
