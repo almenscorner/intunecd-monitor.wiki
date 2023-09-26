@@ -23,7 +23,7 @@ You only need to provide a few parameters to complete the deployment. Before con
 
 Click the button below and fill out the fields that are not pre-populated, the name of the App Service will be the same as configured under **IntuneCD Instance Name**
 
-[![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Falmenscorner%2Fintunecd-monitor%2Fdev%2Fdeploy_template.json)
+[![Deploy to Azure](https://aka.ms/deploytoazurebutton)](https://portal.azure.com/#create/Microsoft.Template/uri/https%3A%2F%2Fraw.githubusercontent.com%2Falmenscorner%2Fintunecd-monitor%2Fmain%2Fdeploy_template.json)
 
 **NOTE:** admin or administrator are not valid usernames for the SQL db user.
 
