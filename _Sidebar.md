@@ -1,5 +1,6 @@
 ### Introduction
 
+* [Getting Started](Home)
 * [Deployment](Deploy)
     * [Create Azure AD App Registration](Deploy#create-azure-ad-app-registration)
     * [Deploy to Azure](Deploy#deploy-to-azure)
