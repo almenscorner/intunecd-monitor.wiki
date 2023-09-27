@@ -1,12 +1,10 @@
 ### Introduction
-
 * [Getting Started](Home)
 * [Deployment](Deploy)
     * [Create Azure AD App Registration](Deploy#create-azure-ad-app-registration)
     * [Deploy to Azure](Deploy#deploy-to-azure)
 
 ### Pages
-
 * [[Dashboard]]
 * [[Changes]]
 * [[Assignments]]
@@ -18,7 +16,6 @@
 * [[API-Docs]]
 
 ### FAQ
-
 * [How to change the timezone?](FAQ#how-to-change-the-timezone)
 * [How do I update IntuneCD Monitor?](FAQ#how-do-i-update-intunecd-monitor)
 
