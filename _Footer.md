@@ -1,1 +1,1 @@
-IntuneCD Opens Source projects
+IntuneCD Open Source projects
