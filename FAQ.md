@@ -11,3 +11,8 @@ Save the settings and restart your app services. Beware: Your schedules that are
 
 ### **Q: How do I update IntuneCD Monitor?**
 Just restart the App Service, the App Service will pull the latest image upon reboot and update itself.
+
+***
+
+### **Q: My tasks are not cancelling, why?**
+Make sure that your "Deployment Template" on the App Service matches what is in the [docker-compose-azure.yml](https://github.com/almenscorner/intunecd-monitor/blob/main/docker-compose-azure.yml) file.
