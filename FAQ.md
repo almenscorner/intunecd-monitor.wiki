@@ -15,4 +15,4 @@ Just restart the App Service, the App Service will pull the latest image upon re
 ***
 
 ### **Q: My tasks are not cancelling, why?**
-Make sure that your "Deployment Template" on the App Service matches what is in the [docker-compose-azure.yml](https://github.com/almenscorner/intunecd-monitor/blob/main/docker-compose-azure.yml) file.
+Make sure that your "Deployment Center" config on the App Service matches what is in the [docker-compose-azure.yml](https://github.com/almenscorner/intunecd-monitor/blob/main/docker-compose-azure.yml) file.
