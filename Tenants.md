@@ -30,4 +30,4 @@ Once clicking **Save**, you'll be redirected to authenticate with an account in 
 ## Edit
 Click the edit button and change the values you wish to change. Note that `Tenant PAT` should be left blank if you do not what to update the token.
 
-When editing, new options shows up for a tenant, mainly the option to choose which branch a given tenant should use from the Git repo when running updates. If you for example backup configurations based on a prefix, a tenant can use that branch for updates. This can be useful if you want to target specific configurations to specific tenants.
+When editing, new options shows up for a tenant, mainly the option to choose which branch a given tenant should use from the Git repo when running updates. If you for example backup configurations based on a prefix, a tenant can use that branch for updates. This can be useful if you want to target specific configurations to specific tenants. For the baseline tenant you can also choose to generate documentation that will be displayed in the /documentation page.
