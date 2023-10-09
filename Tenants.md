@@ -16,8 +16,6 @@ To add a new tenant, just click **NEW TENANT**. The following information is nee
 - Update args
 - Backup args (applicable only to tenants with a Git repo configured)
   - If the `--prefix` argument is provided here **and** the checkbox for `Create new branch` is checked, the name of the branch will be the same as the configured prefix
-- Create documentation (baseline tenant only)
-  - If checked, generates documentation that will be displayed in /documentation
 - Create new branch
   - If checked will push changes to a new branch instead of `main` with the name `intunecd-backup-{date}`
 
