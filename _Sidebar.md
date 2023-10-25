@@ -19,5 +19,6 @@
 * [How to change the timezone?](FAQ#how-to-change-the-timezone)
 * [How do I update IntuneCD Monitor?](FAQ#how-do-i-update-intunecd-monitor)
 * [My tasks are not cancelling, why?](FAQ#my-tasks-are-not-cancelling-why)
+* [IntuneCD failed to run update or backup, now what?](FAQ#intunecd-failed-to-run-update-or-backup-now-what)
 
 ### Developers
