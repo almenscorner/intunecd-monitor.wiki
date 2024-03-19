@@ -18,6 +18,7 @@ You only need to provide a few parameters to complete the deployment. Before con
 <img width="586" alt="Screenshot 2023-09-18 at 15 31 22" src="https://github.com/almenscorner/intunecd-monitor/assets/78877636/4ef1f1a3-16b3-4aca-a55b-dc8d93d13227">
 
 * Continue to create a secret for the application and save the secret value, then go to the **Enterprise** app and note down the Client ID and Object ID.
+> :warning: **IMPORTANT NOTE:** Get the Object ID from the Enterprise App, not the App Registration.
 
 ## Deploy to Azure
 
